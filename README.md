@@ -1,9 +1,18 @@
 # FarmFlow — របៀបទាញយក និងដំឡើង
 
+## មានអ្វីថ្មីក្នុង 1.0.8
+
+- គ្មានផ្ទាំងខ្មៅលោតឡើងពេល FarmFlow ដំណើរការទៀតទេ
+- លទ្ធផល LIVE, DIE និង CHALLENGE របស់ account នៅដដែលក្រោយបិទ និងបើកកម្មវិធីវិញ
+- FarmFlow ចងចាំ folder របស់ MuMu Player
+- ចំនួន device នៅខាងលើបង្ហាញតែ device ដែលកំពុងភ្ជាប់ពិត
+- ទំព័រ SETTING ងាយមើលជាងមុន
+- ផ្នែក **Diagnostics** ថ្មីក្នុង SETTING សម្រាប់ជួយរកមូលហេតុពេលមានបញ្ហា
+
 ## 1. ទាញយក
 
 1. បើកទំព័រ **[Download FarmFlow (version ចុងក្រោយ)](https://github.com/HeanLyhoeng/FarmFlow-Releases/releases/latest)**
-2. នៅក្រោមពាក្យ **Assets** ចុចលើឯកសារ **`FarmFlow-Setup-x.x.x.exe`** (ឧទាហរណ៍ `FarmFlow-Setup-1.0.7.exe`)
+2. នៅក្រោមពាក្យ **Assets** ចុចលើឯកសារ **`FarmFlow-Setup-x.x.x.exe`** (ឧទាហរណ៍ `FarmFlow-Setup-1.0.8.exe`)
 
 > **ទាញយកតែឯកសារ `.exe` មួយនេះគត់។** ឯកសារផ្សេងទៀត (`SHA256SUMS.txt`, `update.json`, `update.json.sig`, `Source code`) មិនចាំបាច់ទេ។
 
@@ -38,6 +47,8 @@ Key ដែលចេញសម្រាប់កុំព្យូទ័រមួ�
 1. បើក MuMu Player ហើយរង់ចាំវាដំណើរការពេញលេញ
 2. បើក FarmFlow
 
+បើ FarmFlow រកមិនឃើញ MuMu Player សូមបើក **SETTING** ហើយនៅ **MuMu Installation Folder** ចុច **Browse...** រួចជ្រើស folder ដែលបានដំឡើង MuMu (ឧទាហរណ៍ `D:\MuMuPlayerGlobal\nx_main`)។ បើត្រឹមត្រូវ វានឹងបង្ហាញ **Valid Path** ហើយរក្សាទុកដោយខ្លួនឯង។
+
 បើកុំព្យូទ័រមិនមាន ADB ទេ FarmFlow នឹងទាញយកវាពី Google ដោយខ្លួនឯង (ប្រហែល 8 MB តែម្តងប៉ុណ្ណោះ)។
 
 ## 5. Update ទៅ version ថ្មី
@@ -45,6 +56,8 @@ Key ដែលចេញសម្រាប់កុំព្យូទ័រមួ�
 ពេលមាន version ថ្មី FarmFlow នឹងបង្ហាញផ្ទាំង **Software Update**។ ចុច **Update Now** រួចរង់ចាំវាដំឡើង។ Account និងការកំណត់របស់អ្នកនៅដដែល។
 
 ដើម្បីពិនិត្យដោយខ្លួនឯង៖ បើក **SETTING** → **Check for Updates**។
+
+ក្រោយ update ទៅ 1.0.8 ជាលើកដំបូង ចំនួន account LIVE និង CHALLENGE អាចប្តូរ ព្រោះ FarmFlow ស្ដារលទ្ធផលពិនិត្យចាស់ៗមកវិញ។
 
 ## ដោះស្រាយបញ្ហា
 
@@ -55,8 +68,19 @@ Key ដែលចេញសម្រាប់កុំព្យូទ័រមួ�
 | **This key has expired** ឬ **License expired** | ទាក់ទងអ្នកលក់ដើម្បីបន្ត license |
 | **The license server cannot be reached** | ពិនិត្យ internet រួចសាកម្តងទៀត |
 | **The system clock appears to have been moved back** | កែថ្ងៃ និងម៉ោងក្នុង Windows ឱ្យត្រឹមត្រូវ |
+| **Automation Settings Missing** | ចុច **Open Automation Settings** ពិនិត្យជម្រើស រួចចុច **Save** |
+| MuMu folder បង្ហាញ **Path Not Found** | Folder ត្រូវបានប្តូរទីតាំង ឬលុប។ ចុច **Browse...** ហើយជ្រើសវាម្តងទៀត |
+| **Operation Failed** | សាកម្តងទៀត។ បើនៅតែកើតឡើង សូមផ្ញើរបាយការណ៍ដូចខាងក្រោម |
 | Setup ប្រាប់ថា FarmFlow កំពុងដំណើរការ | បិទ FarmFlow រួចបន្តដំឡើង |
 | Antivirus រារាំង FarmFlow | កុំបិទ antivirus។ ថតរូបសារនោះ ហើយផ្ញើទៅអ្នកលក់ |
+
+### ផ្ញើរបាយការណ៍បញ្ហា
+
+1. បើក **SETTING** ហើយរកផ្នែក **Diagnostics** នៅខាងក្រោម **About and Updates**
+2. ចុច **Export Diagnostic Report** ហើយរក្សាទុកឯកសារ ZIP
+3. ផ្ញើឯកសារនោះទៅអ្នកលក់ ហើយប្រាប់ថាអ្នកកំពុងធ្វើអ្វីពេលមានបញ្ហា
+
+FarmFlow មិនផ្ញើរបាយការណ៍នេះដោយខ្លួនឯងទេ។ វាលុប password, cookie និង license key ចេញពីរបាយការណ៍។ សូមផ្ញើវាតែទៅអ្នកលក់ប៉ុណ្ណោះ កុំបង្ហោះជាសាធារណៈ។
 
 ## លុបកម្មវិធី
 
